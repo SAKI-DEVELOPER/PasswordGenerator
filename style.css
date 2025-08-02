@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900');
+
+body {
+    font-family: 'Roboto';
+    background: linear-gradient(to left , #4F50B1, #003e9bb9); 
+    width: 95vw;
+    height: 95vh;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    background-color: #ffffffe1;
+    height: 60%;
+    padding: 1rem 0rem 1rem 0rem;
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-width: 340px;
+    border-radius: 1rem;
+
+}
+
+.title{
+    /* border: 2px solid red; */
+    width: 85%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.title h1{
+    width: 100%;
+    font-size: 30px;
+    text-align: center;
+    color: #0041a3bd;
+    font-weight: 900;
+    position: relative;
+}
+
+.title .under {
+    display: flex;
+    justify-content: center;
+}
+.underLine {
+    background-color: #0041a3bd;
+    width: 10rem;
+    height: 0.25rem;
+    position: absolute;
+}
+
+.password {
+    /* border: 2px solid red; */
+    width: 85%;
+    margin-top: 1rem;
+}
+
+.passwordInput {
+    width: 90%;
+    padding: 1rem 5% 1rem 5%;
+    border: none;
+    box-shadow: 0px 0px 5px rgba(202, 202, 202, 0.719);
+    border-radius: 0.25rem;
+    background-color: #fff;
+    font-weight: 600;
+    font-size: 18px;
+    
+}
+
+.controllers {
+    /* border: 2px solid red; */
+    width: 76%;
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    color: #002c6ee0;
+    padding: 1rem;
+    border-radius: 0.25rem;
+    background-color: #fff;
+    margin-top: 1rem;
+}
+
+.range {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    height: fit-content;
+    width: 100%;
+}
+
+.range label {
+    /* border: 2px solid red; */
+    font-size: 16px;
+    font-weight: 600;
+    width:  33.3%;
+}
+
+.rangeInputs {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    width:  66.6%;
+}
+
+.rangeElement {
+    width: 77%;
+}
+
+.rangeOutput {
+    /* border: 2px solid red; */
+    width: 2rem;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    background-color: #68869c41;
+    color: #002c6ea4;
+    font-weight: 900;
+    border-radius: 0.12rem;
+    /* border: none; */
+}
+
+.checkboxes {
+    padding: 0rem;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 100%;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.generate {
+    /* border: 2px solid red; */
+    width: 85%;    
+    margin-top: 1rem;
+}
+
+.generate button{
+    width: 100%;
+    padding: 1rem 0rem 1rem 0rem; 
+    background: linear-gradient(to left , #4F50B1, #003e9bb9);   
+    font-size: 24px;
+    color: #fff;
+    border-radius: 0.5rem;
+    border: none;
+}
+.strength {
+    /* border: 2px solid red; */
+    width: 85%;    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0px;
+    color: #002c6ee0;
+}
+
+.strengthHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.strengthProcess {
+    background-color: #23ff77;
+    border-radius: 1rem;
+    height: 0.6rem;
+}
+
+.empty {
+    color: red;
+    font-weight: 600;
+}

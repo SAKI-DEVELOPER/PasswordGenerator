@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="title">
+              <h1>Password Generator</h1> 
+              <div class="under">
+                <div class="underLine"></div>
+              </div>
+              
+            </div>
+            <div class="password">
+                <input type="text" class="passwordInput" readonly disabled>
+            </div>
+            <div class="controllers">
+                <div class="range">
+                    <label for="Password Length">Password Length</label>
+                    <div class="rangeInputs">
+                        <input type="range" name="Password Length" value="4.165" class="rangeElement">
+                        <!-- <input type="number" class="rangeOutput" value="24" disabled readonly> -->
+                        <div class="rangeOutput" value="24">12</div>
+                    </div>
+                    
+                </div>
+                <div class="checkboxes">
+                    <div class="row">
+                    <label for="uppercase">Include Uppercase</label>
+                    <input type="checkbox" class="checkbox" name="uppercase" checked>
+                    </div>
+                    <div class="row">
+                    <label for="lowercase">Include Lowercase</label>
+                    <input type="checkbox" class="checkbox" name="lowercase" checked>
+                    </div>
+                    <div class="row">
+                    <label for="numbers">Include Numbers</label>
+                    <input type="checkbox" class="checkbox" name="numbers" checked>
+                    </div>
+                    <div class="row">
+                    <label for="symbols">Include Symbols</label>
+                    <input type="checkbox" class="checkbox" name="symbols" checked>
+                    </div>
+                </div>
+            </div>
+            <div class="generate">
+                <button>Generate Password</button>
+            </div>
+            <div class="strength">
+                <div class="strengthHead">
+                    <p class="strengthTitle">Password Strength:</p>
+                    <p><strong class="strengthStatus"></strong></p>
+                </div>
+                <div class="strengthProcess"></div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
